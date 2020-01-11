@@ -1,0 +1,1 @@
+# If your tomcat server port is already busy,Then double click on server tab in eclipse and just change the port no in server configuration
